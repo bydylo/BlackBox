@@ -6,5 +6,8 @@ include ':Bcore:pine-xposed'
 include ':Bcore:pine-core'
 include ':Bcore:pine-xposed-res'
 include ':android-mirror'
+include ':libs:stateview'
+include ':libs:catloading'
+include ':libs:free-reflection'
 
 rootProject.name = "BlackBox"
